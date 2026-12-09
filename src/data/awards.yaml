@@ -2,6 +2,7 @@
 # Each item: text, optional detail, optional links [{label, url}].
 - year: 2026
   items:
+    - text: "CNRS Scientific Excellence Award (RIPEC)"
     - text: "Top Cited Article — Human Brain Mapping (Wiley)"
       detail: "“Brain structure ages — A new biomarker for multi-disease classification”, among work published in Human Brain Mapping in 2024."
       links: [{label: Certificate, url: "https://drive.google.com/file/d/1EqXJQpuMTC8ATrPYR63caAiuQABrao1-/view"}]
